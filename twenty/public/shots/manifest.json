@@ -1,0 +1,44 @@
+[
+  {
+    "file": "deal-detail-desktop-1440x900.webp",
+    "page": "deal-detail",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "deal-detail-mobile-390x844.webp",
+    "page": "deal-detail",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "deal-detail-tablet-768x1024.webp",
+    "page": "deal-detail",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "deals-desktop-1440x900.webp",
+    "page": "deals",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "deals-mobile-390x844.webp",
+    "page": "deals",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "deals-tablet-768x1024.webp",
+    "page": "deals",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  }
+]

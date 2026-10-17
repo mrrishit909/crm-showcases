@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Identity tokens for "Canopy Grove": background / surface / ink / accent / accent-2 (docs/WEBSITE_DESIGN_PLAN.md, section 09). */
+:root {
+  --bg: #101820;
+  --surface: #18232e;
+  --ink: #eef2f6;
+  --accent: #f2b705;
+  --accent-2: #4cc9a7;
+  --line: #33475a;
+  --font-display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --font-body: 'Source Sans 3 Variable', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
+}
+html { scroll-behavior: auto; scroll-padding-top: 4.5rem; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, .display { font-family: var(--font-display); letter-spacing: -0.02em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.tree :focus-visible, .rail :focus-visible { outline-offset: -3px; }
+::selection { background: var(--accent); color: #101820; }
+
+[data-reveal] { transition: opacity 600ms ease, transform 600ms ease; }
+[data-reveal][data-inview='false'] { opacity: 0; transform: translateY(14px); }
+
+/* hero canopy: branches draw once, then rest */
+.branch { fill: none; stroke: var(--accent-2); stroke-width: 1.4; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.8s cubic-bezier(.3, .6, .2, 1) forwards; animation-delay: var(--d, 0s); }
+.branch.restricted { stroke: var(--accent); stroke-dasharray: 5 6; stroke-dashoffset: 0; opacity: 0; animation: fadeDim 1.2s ease forwards; animation-delay: var(--d, 0s); }
+.leaf { fill: var(--bg); stroke: var(--accent-2); stroke-width: 1.6; opacity: 0; animation: fade 0.6s ease forwards; animation-delay: var(--d, 0s); }
+.leaf.restricted { stroke: var(--accent); stroke-dasharray: 3 3; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes fade { to { opacity: 1; } }
+@keyframes fadeDim { to { opacity: 0.8; } }
+
+/* org tree connectors */
+.tree ul ul { margin-left: 1.25rem; padding-left: 1rem; border-left: 1px solid var(--line); }
+.tree li { position: relative; }
+.tree ul ul > li::before { content: ''; position: absolute; left: -1rem; top: 1.4rem; width: 0.9rem; border-top: 1px solid var(--line); }
+
+/* campaign rail */
+.rail-line { background: linear-gradient(to right, var(--accent-2) var(--p, 0%), var(--line) var(--p, 0%)); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+  [data-reveal][data-inview='false'] { opacity: 1; transform: none; }
+}

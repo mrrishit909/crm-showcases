@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Identity tokens for "Dovecote Roost": background / surface / ink / accent / accent-2. Change them only with a reason from docs/WEBSITE_DESIGN_PLAN.md. */
+:root {
+  --bg: #fff8f0;
+  --surface: #ffffff;
+  --ink: #24313f;
+  --accent: #ee6c4d;
+  --accent-2: #3d8bb5;
+  --font-display: 'Outfit Variable', system-ui, sans-serif;
+  --font-body: 'Lexend Variable', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, monospace, ui-monospace, monospace;
+}
+html { scroll-behavior: auto; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+button:disabled { cursor: not-allowed; opacity: 0.5; }
+/* pigeonhole motif: arched cubbies, very faint */
+.roost-grid { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='88'%3E%3Cpath d='M8 88V40a28 28 0 0 1 56 0v48' fill='none' stroke='%23eadccb' stroke-width='2'/%3E%3C/svg%3E"); background-size: 72px 88px; }
+/* the wall between the staff panel and the requester panel */
+.roost-wall { background: var(--ink); background-image: repeating-linear-gradient(135deg, transparent 0 5px, rgba(255, 248, 240, 0.28) 5px 7px); }
+.marker { -webkit-box-decoration-break: clone; box-decoration-break: clone; background: linear-gradient(transparent 60%, var(--accent) 60% 90%, transparent 90%); padding: 0 0.08em; }
+.roost-range { accent-color: #b73a21; cursor: pointer; }
+.cubby { border-radius: 50% 50% 28px 28px / 130px 130px 28px 28px; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); }
+[data-reveal] { transition: opacity 600ms ease, transform 600ms ease; }
+[data-reveal][data-inview='false'] { opacity: 0; transform: translateY(14px); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+  [data-reveal][data-inview='false'] { opacity: 1; transform: none; }
+}

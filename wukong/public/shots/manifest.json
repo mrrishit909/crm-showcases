@@ -1,0 +1,191 @@
+[
+  {
+    "file": "campaign-desktop-1440x900.webp",
+    "page": "campaign",
+    "device": "desktop",
+    "width": 1440,
+    "height": 1392
+  },
+  {
+    "file": "campaign-mobile-390x844.webp",
+    "page": "campaign",
+    "device": "mobile",
+    "width": 390,
+    "height": 2036
+  },
+  {
+    "file": "campaign-tablet-768x1024.webp",
+    "page": "campaign",
+    "device": "tablet",
+    "width": 768,
+    "height": 1840
+  },
+  {
+    "file": "campaigns-desktop-1440x900.webp",
+    "page": "campaigns",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "campaigns-mobile-390x844.webp",
+    "page": "campaigns",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "campaigns-tablet-768x1024.webp",
+    "page": "campaigns",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "dashboard-desktop-1440x900.webp",
+    "page": "dashboard",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "dashboard-mobile-390x844.webp",
+    "page": "dashboard",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "dashboard-tablet-768x1024.webp",
+    "page": "dashboard",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "jobs-desktop-1440x900.webp",
+    "page": "jobs",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "jobs-mobile-390x844.webp",
+    "page": "jobs",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "jobs-tablet-768x1024.webp",
+    "page": "jobs",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "lead-desktop-1440x900.webp",
+    "page": "lead",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "lead-mobile-390x844.webp",
+    "page": "lead",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "lead-tablet-768x1024.webp",
+    "page": "lead",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "leads-desktop-1440x900.webp",
+    "page": "leads",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "leads-mobile-390x844.webp",
+    "page": "leads",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "leads-tablet-768x1024.webp",
+    "page": "leads",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "org-desktop-1440x900.webp",
+    "page": "org",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "org-mobile-390x844.webp",
+    "page": "org",
+    "device": "mobile",
+    "width": 390,
+    "height": 1269
+  },
+  {
+    "file": "org-tablet-768x1024.webp",
+    "page": "org",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "segments-desktop-1440x900.webp",
+    "page": "segments",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "segments-mobile-390x844.webp",
+    "page": "segments",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "segments-tablet-768x1024.webp",
+    "page": "segments",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "tasks-desktop-1440x900.webp",
+    "page": "tasks",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "tasks-mobile-390x844.webp",
+    "page": "tasks",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "tasks-tablet-768x1024.webp",
+    "page": "tasks",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  }
+]

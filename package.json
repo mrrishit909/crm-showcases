@@ -1,0 +1,27 @@
+{
+  "name": "crm-showcases",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Eleven static showcase sites for eleven original CRM applications. The applications are private and not hosted.",
+  "workspaces": [
+    "_kit",
+    "akaunting",
+    "dolibarr",
+    "erpnext",
+    "huly",
+    "idurar",
+    "krayin",
+    "monica",
+    "nocobase",
+    "suitecrm",
+    "twenty",
+    "wukong"
+  ],
+  "scripts": {
+    "build": "node scripts/build-all.mjs",
+    "build:one": "node scripts/build-all.mjs --only"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

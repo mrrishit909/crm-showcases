@@ -1,0 +1,107 @@
+[
+  {
+    "file": "dashboard-desktop-1440x900.webp",
+    "page": "dashboard",
+    "device": "desktop",
+    "width": 1440,
+    "height": 1039
+  },
+  {
+    "file": "dashboard-mobile-390x844.webp",
+    "page": "dashboard",
+    "device": "mobile",
+    "width": 390,
+    "height": 1849
+  },
+  {
+    "file": "dashboard-tablet-768x1024.webp",
+    "page": "dashboard",
+    "device": "tablet",
+    "width": 768,
+    "height": 1265
+  },
+  {
+    "file": "editor-desktop-1440x900.webp",
+    "page": "editor",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "editor-mobile-390x844.webp",
+    "page": "editor",
+    "device": "mobile",
+    "width": 390,
+    "height": 1030
+  },
+  {
+    "file": "editor-tablet-768x1024.webp",
+    "page": "editor",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "expenses-desktop-1440x900.webp",
+    "page": "expenses",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "expenses-mobile-390x844.webp",
+    "page": "expenses",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "expenses-tablet-768x1024.webp",
+    "page": "expenses",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "invoice-desktop-1440x900.webp",
+    "page": "invoice",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "invoice-mobile-390x844.webp",
+    "page": "invoice",
+    "device": "mobile",
+    "width": 390,
+    "height": 984
+  },
+  {
+    "file": "invoice-tablet-768x1024.webp",
+    "page": "invoice",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "invoices-desktop-1440x900.webp",
+    "page": "invoices",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "invoices-mobile-390x844.webp",
+    "page": "invoices",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "invoices-tablet-768x1024.webp",
+    "page": "invoices",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  }
+]

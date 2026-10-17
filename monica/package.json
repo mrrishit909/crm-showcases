@@ -1,0 +1,29 @@
+{
+  "name": "@showcase/monica",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Showcase site \"Kin Journal\" for Kin (apps/03-monica)",
+  "scripts": {
+    "dev": "next dev -p 3403",
+    "build": "next build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "5.3.0",
+    "@fontsource-variable/fraunces": "5.3.0",
+    "@showcase/kit": "*",
+    "lucide-react": "0.577.0",
+    "next": "16.4.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "autoprefixer": "10.6.1",
+    "postcss": "8.5.30",
+    "tailwindcss": "3.4.19",
+    "typescript": "5.9.3"
+  }
+}

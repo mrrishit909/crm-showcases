@@ -1,0 +1,107 @@
+[
+  {
+    "file": "access-desktop-1440x900.webp",
+    "page": "access",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "access-mobile-390x844.webp",
+    "page": "access",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "access-tablet-768x1024.webp",
+    "page": "access",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "home-desktop-1440x900.webp",
+    "page": "home",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "home-mobile-390x844.webp",
+    "page": "home",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "home-tablet-768x1024.webp",
+    "page": "home",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "lead-desktop-1440x900.webp",
+    "page": "lead",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "lead-mobile-390x844.webp",
+    "page": "lead",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "lead-tablet-768x1024.webp",
+    "page": "lead",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "leads-desktop-1440x900.webp",
+    "page": "leads",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "leads-mobile-390x844.webp",
+    "page": "leads",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "leads-tablet-768x1024.webp",
+    "page": "leads",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "routing-desktop-1440x900.webp",
+    "page": "routing",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "routing-mobile-390x844.webp",
+    "page": "routing",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "routing-tablet-768x1024.webp",
+    "page": "routing",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  }
+]

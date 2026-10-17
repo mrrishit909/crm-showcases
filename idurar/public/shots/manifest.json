@@ -1,0 +1,149 @@
+[
+  {
+    "file": "mywork-desktop-1440x900.webp",
+    "page": "mywork",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "mywork-mobile-390x844.webp",
+    "page": "mywork",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "mywork-tablet-768x1024.webp",
+    "page": "mywork",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "portal-desktop-1440x900.webp",
+    "page": "portal",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "portal-mobile-390x844.webp",
+    "page": "portal",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "portal-tablet-768x1024.webp",
+    "page": "portal",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "portal-ticket-desktop-1440x900.webp",
+    "page": "portal-ticket",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "portal-ticket-mobile-390x844.webp",
+    "page": "portal-ticket",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "portal-ticket-tablet-768x1024.webp",
+    "page": "portal-ticket",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "tasks-desktop-1440x900.webp",
+    "page": "tasks",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "tasks-mobile-390x844.webp",
+    "page": "tasks",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "tasks-tablet-768x1024.webp",
+    "page": "tasks",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "team-desktop-1440x900.webp",
+    "page": "team",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "team-mobile-390x844.webp",
+    "page": "team",
+    "device": "mobile",
+    "width": 390,
+    "height": 1467
+  },
+  {
+    "file": "team-tablet-768x1024.webp",
+    "page": "team",
+    "device": "tablet",
+    "width": 768,
+    "height": 1223
+  },
+  {
+    "file": "ticket-desktop-1440x900.webp",
+    "page": "ticket",
+    "device": "desktop",
+    "width": 1440,
+    "height": 1081
+  },
+  {
+    "file": "ticket-mobile-390x844.webp",
+    "page": "ticket",
+    "device": "mobile",
+    "width": 390,
+    "height": 1477
+  },
+  {
+    "file": "ticket-tablet-768x1024.webp",
+    "page": "ticket",
+    "device": "tablet",
+    "width": 768,
+    "height": 1205
+  },
+  {
+    "file": "tickets-desktop-1440x900.webp",
+    "page": "tickets",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "tickets-mobile-390x844.webp",
+    "page": "tickets",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "tickets-tablet-768x1024.webp",
+    "page": "tickets",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  }
+]

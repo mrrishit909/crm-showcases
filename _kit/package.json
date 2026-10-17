@@ -1,0 +1,9 @@
+{
+  "name": "@showcase/kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Headless building blocks shared by the eleven showcase sites: honesty labels, reduced-motion hooks, asset paths. No visual identity lives here.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "peerDependencies": { "react": "19.3.1", "react-dom": "19.3.1" }
+}

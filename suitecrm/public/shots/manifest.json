@@ -1,0 +1,191 @@
+[
+  {
+    "file": "contacts-desktop-1440x900.webp",
+    "page": "contacts",
+    "device": "desktop",
+    "width": 1440,
+    "height": 1165
+  },
+  {
+    "file": "contacts-mobile-390x844.webp",
+    "page": "contacts",
+    "device": "mobile",
+    "width": 390,
+    "height": 2029
+  },
+  {
+    "file": "contacts-tablet-768x1024.webp",
+    "page": "contacts",
+    "device": "tablet",
+    "width": 768,
+    "height": 1937
+  },
+  {
+    "file": "dashboard-desktop-1440x900.webp",
+    "page": "dashboard",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "dashboard-mobile-390x844.webp",
+    "page": "dashboard",
+    "device": "mobile",
+    "width": 390,
+    "height": 1471
+  },
+  {
+    "file": "dashboard-tablet-768x1024.webp",
+    "page": "dashboard",
+    "device": "tablet",
+    "width": 768,
+    "height": 1086
+  },
+  {
+    "file": "import-wizard-desktop-1440x900.webp",
+    "page": "import-wizard",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "import-wizard-mobile-390x844.webp",
+    "page": "import-wizard",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "import-wizard-tablet-768x1024.webp",
+    "page": "import-wizard",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "opportunities-desktop-1440x900.webp",
+    "page": "opportunities",
+    "device": "desktop",
+    "width": 1440,
+    "height": 1395
+  },
+  {
+    "file": "opportunities-mobile-390x844.webp",
+    "page": "opportunities",
+    "device": "mobile",
+    "width": 390,
+    "height": 3865
+  },
+  {
+    "file": "opportunities-tablet-768x1024.webp",
+    "page": "opportunities",
+    "device": "tablet",
+    "width": 768,
+    "height": 3753
+  },
+  {
+    "file": "queue-desktop-1440x900.webp",
+    "page": "queue",
+    "device": "desktop",
+    "width": 1440,
+    "height": 1186
+  },
+  {
+    "file": "queue-mobile-390x844.webp",
+    "page": "queue",
+    "device": "mobile",
+    "width": 390,
+    "height": 2362
+  },
+  {
+    "file": "queue-tablet-768x1024.webp",
+    "page": "queue",
+    "device": "tablet",
+    "width": 768,
+    "height": 1532
+  },
+  {
+    "file": "report-builder-desktop-1440x900.webp",
+    "page": "report-builder",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "report-builder-mobile-390x844.webp",
+    "page": "report-builder",
+    "device": "mobile",
+    "width": 390,
+    "height": 858
+  },
+  {
+    "file": "report-builder-tablet-768x1024.webp",
+    "page": "report-builder",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "report-desktop-1440x900.webp",
+    "page": "report",
+    "device": "desktop",
+    "width": 1440,
+    "height": 1457
+  },
+  {
+    "file": "report-mobile-390x844.webp",
+    "page": "report",
+    "device": "mobile",
+    "width": 390,
+    "height": 1459
+  },
+  {
+    "file": "report-tablet-768x1024.webp",
+    "page": "report",
+    "device": "tablet",
+    "width": 768,
+    "height": 1418
+  },
+  {
+    "file": "workflow-desktop-1440x900.webp",
+    "page": "workflow",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "workflow-mobile-390x844.webp",
+    "page": "workflow",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "workflow-tablet-768x1024.webp",
+    "page": "workflow",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "workflows-desktop-1440x900.webp",
+    "page": "workflows",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "workflows-mobile-390x844.webp",
+    "page": "workflows",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "workflows-tablet-768x1024.webp",
+    "page": "workflows",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  }
+]

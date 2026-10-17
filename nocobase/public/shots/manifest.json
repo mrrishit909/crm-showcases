@@ -1,0 +1,107 @@
+[
+  {
+    "file": "builder-desktop-1440x900.webp",
+    "page": "builder",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "builder-mobile-390x844.webp",
+    "page": "builder",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "builder-tablet-768x1024.webp",
+    "page": "builder",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "collections-desktop-1440x900.webp",
+    "page": "collections",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "collections-mobile-390x844.webp",
+    "page": "collections",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "collections-tablet-768x1024.webp",
+    "page": "collections",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "data-desktop-1440x900.webp",
+    "page": "data",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "data-mobile-390x844.webp",
+    "page": "data",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "data-tablet-768x1024.webp",
+    "page": "data",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "form-desktop-1440x900.webp",
+    "page": "form",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "form-mobile-390x844.webp",
+    "page": "form",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "form-tablet-768x1024.webp",
+    "page": "form",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "home-desktop-1440x900.webp",
+    "page": "home",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "home-mobile-390x844.webp",
+    "page": "home",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "home-tablet-768x1024.webp",
+    "page": "home",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "file": "home-desktop-1440x900.webp",
+    "page": "home",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "home-mobile-390x844.webp",
+    "page": "home",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "home-tablet-768x1024.webp",
+    "page": "home",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "journal-editor-desktop-1440x900.webp",
+    "page": "journal-editor",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "journal-editor-mobile-390x844.webp",
+    "page": "journal-editor",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "journal-editor-tablet-768x1024.webp",
+    "page": "journal-editor",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "people-desktop-1440x900.webp",
+    "page": "people",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "people-mobile-390x844.webp",
+    "page": "people",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "people-tablet-768x1024.webp",
+    "page": "people",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "person-desktop-1440x900.webp",
+    "page": "person",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "person-mobile-390x844.webp",
+    "page": "person",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "person-tablet-768x1024.webp",
+    "page": "person",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  }
+]

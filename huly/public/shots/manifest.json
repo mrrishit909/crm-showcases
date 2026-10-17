@@ -1,0 +1,107 @@
+[
+  {
+    "file": "board-desktop-1440x900.webp",
+    "page": "board",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "board-mobile-390x844.webp",
+    "page": "board",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "board-tablet-768x1024.webp",
+    "page": "board",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "document-desktop-1440x900.webp",
+    "page": "document",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "document-mobile-390x844.webp",
+    "page": "document",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "document-tablet-768x1024.webp",
+    "page": "document",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "home-desktop-1440x900.webp",
+    "page": "home",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "home-mobile-390x844.webp",
+    "page": "home",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "home-tablet-768x1024.webp",
+    "page": "home",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "projects-desktop-1440x900.webp",
+    "page": "projects",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "projects-mobile-390x844.webp",
+    "page": "projects",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "projects-tablet-768x1024.webp",
+    "page": "projects",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "room-desktop-1440x900.webp",
+    "page": "room",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "room-mobile-390x844.webp",
+    "page": "room",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "room-tablet-768x1024.webp",
+    "page": "room",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  }
+]

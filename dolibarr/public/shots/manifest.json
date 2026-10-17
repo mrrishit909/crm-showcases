@@ -1,0 +1,149 @@
+[
+  {
+    "file": "audit-desktop-1440x900.webp",
+    "page": "audit",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "audit-mobile-390x844.webp",
+    "page": "audit",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "audit-tablet-768x1024.webp",
+    "page": "audit",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "contacts-desktop-1440x900.webp",
+    "page": "contacts",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "contacts-mobile-390x844.webp",
+    "page": "contacts",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "contacts-tablet-768x1024.webp",
+    "page": "contacts",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "dashboard-desktop-1440x900.webp",
+    "page": "dashboard",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "dashboard-mobile-390x844.webp",
+    "page": "dashboard",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "dashboard-tablet-768x1024.webp",
+    "page": "dashboard",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "invoices-off-desktop-1440x900.webp",
+    "page": "invoices-off",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "invoices-off-mobile-390x844.webp",
+    "page": "invoices-off",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "invoices-off-tablet-768x1024.webp",
+    "page": "invoices-off",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "modules-desktop-1440x900.webp",
+    "page": "modules",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "modules-mobile-390x844.webp",
+    "page": "modules",
+    "device": "mobile",
+    "width": 390,
+    "height": 1589
+  },
+  {
+    "file": "modules-tablet-768x1024.webp",
+    "page": "modules",
+    "device": "tablet",
+    "width": 768,
+    "height": 1345
+  },
+  {
+    "file": "order-desktop-1440x900.webp",
+    "page": "order",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "order-mobile-390x844.webp",
+    "page": "order",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "order-tablet-768x1024.webp",
+    "page": "order",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "orders-desktop-1440x900.webp",
+    "page": "orders",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "orders-mobile-390x844.webp",
+    "page": "orders",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "orders-tablet-768x1024.webp",
+    "page": "orders",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  }
+]

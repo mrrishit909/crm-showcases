@@ -1,0 +1,65 @@
+[
+  {
+    "file": "dashboard-desktop-1440x900.webp",
+    "page": "dashboard",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "dashboard-mobile-390x844.webp",
+    "page": "dashboard",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "dashboard-tablet-768x1024.webp",
+    "page": "dashboard",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "order-desktop-1440x900.webp",
+    "page": "order",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "order-mobile-390x844.webp",
+    "page": "order",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "order-tablet-768x1024.webp",
+    "page": "order",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "trial-balance-desktop-1440x900.webp",
+    "page": "trial-balance",
+    "device": "desktop",
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "file": "trial-balance-mobile-390x844.webp",
+    "page": "trial-balance",
+    "device": "mobile",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "file": "trial-balance-tablet-768x1024.webp",
+    "page": "trial-balance",
+    "device": "tablet",
+    "width": 768,
+    "height": 1024
+  }
+]
