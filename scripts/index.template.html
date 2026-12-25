@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CRM showcases: eleven CRMs, eleven sites</title>
+<meta name="description" content="Eleven static showcase sites for eleven original CRM applications. Real screenshots with synthetic data; the applications themselves are private.">
+<link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Serif";font-style:italic;src:url(fonts/instrument-serif-latin-400-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"DM Mono";src:url(fonts/dm-mono-latin-400-normal.woff2) format("woff2");font-display:swap}
+:root{--paper:#f3efe6;--ink:#14130f;--muted:#5d594f;--rule:#d8d1c2;--hot:#e8451c;--card:#fffdf8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "IBM Plex Sans",system-ui,sans-serif}
+a{color:inherit}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+.mono{font-family:"DM Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--ink)}
+header.top a{text-decoration:none}
+header.top a:hover,header.top a:focus-visible{text-decoration:underline}
+.hero{padding:clamp(56px,10vw,140px) 0 clamp(40px,6vw,80px);display:grid;grid-template-columns:1fr;gap:28px}
+.hero h1{margin:0;font:400 clamp(64px,13vw,196px)/.86 "Instrument Serif",Georgia,serif;letter-spacing:-.025em}
+.hero h1 em{color:var(--hot)}
+.hero .lede{display:grid;grid-template-columns:minmax(0,34rem) auto;gap:24px 48px;align-items:end;justify-content:space-between}
+.hero p{margin:0;font-size:clamp(17px,1.6vw,20px);color:var(--ink)}
+.hero .count{text-align:right;color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-bottom:clamp(48px,7vw,96px)}
+.facts div{padding:18px 20px 20px 0}
+.facts div+div{padding-left:20px;border-left:1px solid var(--rule)}
+.facts b{display:block;font-weight:400;margin-bottom:4px}
+.facts span{color:var(--muted);font-size:15px}
+ol.sites{list-style:none;margin:0;padding:0}
+.site{border-top:1px solid var(--ink)}
+.site:last-child{border-bottom:1px solid var(--ink)}
+.site a{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.1fr);gap:0 32px;align-items:center;padding:28px 0;text-decoration:none}
+.num{font:400 15px/1 "DM Mono",ui-monospace,monospace;color:var(--hot);align-self:start;padding-top:12px}
+.site h2{margin:0 0 10px;font:400 clamp(36px,4.6vw,64px)/.95 "Instrument Serif",Georgia,serif;letter-spacing:-.015em;transition:color .25s}
+.site .app{color:var(--muted);margin-bottom:12px}
+.site p{margin:0;max-width:30rem}
+.site .go{display:inline-block;margin-top:16px;border-bottom:1px solid currentColor;padding-bottom:1px}
+.shot{position:relative;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--ink);background:var(--card);border-radius:6px}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.site a:hover h2,.site a:focus-visible h2{color:var(--hot)}
+.site a:hover .shot img,.site a:focus-visible .shot img{transform:scale(1.035) translateY(-1.5%)}
+.site a:focus-visible{outline:3px solid var(--hot);outline-offset:6px}
+footer{padding:56px 0 72px;display:grid;grid-template-columns:minmax(0,40rem) auto;gap:24px;justify-content:space-between;color:var(--muted);font-size:15px}
+footer a{color:var(--ink)}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .site{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+    @keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+  }
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero h1,.hero .lede{animation:in .9s cubic-bezier(.2,.7,.2,1) both}
+  .hero .lede{animation-delay:.12s}
+  @keyframes in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:900px){
+  .hero .lede{grid-template-columns:1fr}
+  .hero .count{text-align:left}
+  .site a{grid-template-columns:44px minmax(0,1fr);gap:18px 16px}
+  .shot{grid-column:1/-1;grid-row:1}
+  .num{padding-top:8px}
+  .facts{grid-template-columns:1fr}
+  .facts div,.facts div+div{padding:16px 0;border-left:0}
+  .facts div+div{border-top:1px solid var(--rule)}
+  footer{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span class="mono">CRM showcases</span>
+    <a class="mono" href="https://mrrishit909.github.io/projects/">Portfolio</a>
+  </header>
+  <section class="hero" aria-labelledby="title">
+    <h1 id="title">Eleven CRMs,<br><em>eleven</em> sites.</h1>
+    <div class="lede">
+      <p>Each site walks through one CRM application I built from scratch, with real screenshots of it running on synthetic data and a labelled tour of its rules.</p>
+      <div class="count mono">__COUNT__ sites / one shared kit</div>
+    </div>
+  </section>
+  <div class="facts">
+    <div><b class="mono">Real captures</b><span>Every screenshot is the running application with invented names and reserved test domains.</span></div>
+    <div><b class="mono">Private source</b><span>The applications are not hosted and their code is private, so no site has a "launch app" button.</span></div>
+    <div><b class="mono">Original work</b><span>Each one is inspired by a known open-source CRM. No code, assets or trademarks from those products.</span></div>
+  </div>
+  <ol class="sites">
+__CARDS__
+  </ol>
+  <footer>
+    <p>Tours on each site are illustrations of the application's own rules, written for the page. They are not the application and not a live backend. Measured performance appears only where it was measured, on one laptop.</p>
+    <p><a href="https://github.com/mrrishit909/crm-showcases">Source for these sites</a></p>
+  </footer>
+</div>
+</body>
+</html>

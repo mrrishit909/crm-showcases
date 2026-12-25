@@ -22,12 +22,24 @@ for (const slug of sites) {
   if (r.status !== 0) throw new Error(`build failed: ${slug}`);
   cpSync(join(dir, 'out'), join(dist, slug), { recursive: true });
   const cfg = readFileSync(join(dir, 'src', 'site.config.ts'), 'utf8');
-  built.push({ slug, name: /"name": "([^"]+)"/.exec(cfg)?.[1] ?? slug, tagline: /"tagline": "([^"]+)"/.exec(cfg)?.[1] ?? '' });
+  const field = (k) => new RegExp(`"${k}": "([^"]+)"`).exec(cfg)?.[1] ?? '';
+  built.push({ slug, name: field('name') || slug, tagline: field('tagline'), app: field('appName'), inspiredBy: field('inspiredBy') });
 }
-const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-writeFileSync(
-  join(dist, 'index.html'),
-  `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CRM showcases</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1rem;color:#1a1a1a;background:#fff}a{color:#0b57d0}li{margin:.6rem 0}</style></head><body><main><h1>CRM showcases</h1><p>Eleven standalone showcase sites for eleven original CRM applications built in one monorepo. None of the applications is hosted publicly and their source is private; each site shows real screenshots with synthetic data and a labelled product tour. <a href="https://mrrishit909.github.io/projects/">Back to the portfolio</a>.</p><ul>${built.map((b) => `<li><a href="./${b.slug}/">${esc(b.name)}</a>: ${esc(b.tagline)}</li>`).join('')}</ul></main></body></html>`,
-);
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+// The index page: scripts/index.template.html with one row per site. scripts/index-thumbs/<slug>.webp is a capture of
+// that site's first screen (1440x900 viewport at 0.8 scale, WebP q80); retake it when a site's opening screen changes.
+const card = (b, i) => `    <li class="site"><a href="./${b.slug}/">
+      <span class="num">${String(i + 1).padStart(2, '0')}</span>
+      <div><h2>${esc(b.name)}</h2><div class="app mono">${esc(b.app || b.name)}${b.inspiredBy ? `, inspired by ${esc(b.inspiredBy)}` : ''}</div><p>${esc(b.tagline)}</p><span class="go mono">Open the site</span></div>
+      <div class="shot"><img src="./thumbs/${b.slug}.webp" alt="Opening screen of the ${esc(b.name)} site" width="1152" height="720" ${i < 2 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></div>
+    </a></li>`;
+const template = readFileSync(join(root, 'scripts', 'index.template.html'), 'utf8');
+writeFileSync(join(dist, 'index.html'), template.replace('__COUNT__', String(built.length)).replace('__CARDS__', built.map(card).join('\n')));
+cpSync(join(root, 'scripts', 'index-thumbs'), join(dist, 'thumbs'), { recursive: true });
+mkdirSync(join(dist, 'fonts'), { recursive: true });
+for (const f of ['instrument-serif/files/instrument-serif-latin-400-normal.woff2', 'instrument-serif/files/instrument-serif-latin-400-italic.woff2',
+  'ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2', 'dm-mono/files/dm-mono-latin-400-normal.woff2']) {
+  cpSync(join(root, 'node_modules', '@fontsource', f), join(dist, 'fonts', f.split('/').pop()));
+}
 writeFileSync(join(dist, '.nojekyll'), '');
 console.log(`assembled ${built.length} sites into dist`);
